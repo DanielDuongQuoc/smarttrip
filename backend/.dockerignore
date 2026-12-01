@@ -1,0 +1,18 @@
+# Loại bỏ môi trường ảo, cache, bộ test và secret khỏi Docker build context
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+tests/
+.env
+.env.*
+!.env.example
+.git/
+.gitignore
+*.md
